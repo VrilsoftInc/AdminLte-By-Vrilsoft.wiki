@@ -10,4 +10,4 @@ For each new view, you can add the _**content**_ portion of any AdminLte.Io them
 
 In the _Layout file in the shared view folder, you will find that file contains all the head, body and footer and navigation menu for the theme to function correctly. The _**RenderBody**_ text is what renders your non shared views from your controllers to the main _Layout file. That is why you only need to add the content <!-- Content --> section of any AdminLte.Io page to your new views. 
 
-If you have any questions, you may let us know. 
+If you have any questions, [you may let us know](https://github.com/VrilsoftInc/AdminLte-By-Vrilsoft/issues/new/choose).
